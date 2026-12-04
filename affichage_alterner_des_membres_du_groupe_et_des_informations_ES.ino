@@ -27,11 +27,11 @@
     oled.setTextSize(1);
     oled.setCursor(0, 0);
   
-    oled.println("Groupe : LISI3");
+    oled.println("Groupe : LISI3D");
     oled.println("Matiere : IoT Energie");
   
     oled.println();
-    oled.println("Ibrahim Sbouai");
+    oled.println("Mayssa Salhi");
   
     oled.display();
     delay(3000);
@@ -40,23 +40,14 @@
     oled.clearDisplay();
     oled.setCursor(0, 0);
   
-    oled.println("Groupe : LISI3");
-    oled.println("Mohamed Aziz");
-    oled.println("Romdhan");
+    oled.println("Groupe : LISI3D");
+    oled.println("Jihen tourki");
+    
   
     oled.display();
     delay(3000);
   
-    // Page 3 : Troisieme membre
-    oled.clearDisplay();
-    oled.setCursor(0, 0);
-  
-    oled.println("Groupe : LISI3");
-    oled.println("Mohamed Yassine");
-    oled.println("Touiti");
-  
-    oled.display();
-    delay(3000);
+   
   
     // Page 4 : Informations de l'ESP32
     oled.clearDisplay();
